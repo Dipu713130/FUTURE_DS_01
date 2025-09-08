@@ -1,5 +1,5 @@
 
-# 📊 Task(Superstore_Sales_Dashboard)_DS_01
+# 📊 Superstore_Sales_Dashboard_Report (Power BI)
 
 ## 📌 Overview
 This project presents an **interactive Power BI dashboard** built on the **Superstore dataset**.  
